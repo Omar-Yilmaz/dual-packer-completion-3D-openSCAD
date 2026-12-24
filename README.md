@@ -17,3 +17,10 @@ python "dual packer.py"
 ```
 
 Open the generated `.scad` file in [OpenSCAD](https://openscad.org/) to inspect or export to STL.
+
+---
+
+## Author & License
+
+**Omar Yilmaz** — Department of Petroleum Engineering, University of Kirkuk ([GitHub](https://github.com/Omar-Yilmaz))  
+Licensed under the [MIT License](./LICENSE).
